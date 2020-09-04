@@ -1,7 +1,3 @@
-## CloudSchool                                                                                                                         
-Another School Management System build with Laravel and PHP 7
-
-
 ## Index
 
 - [Have a Query?](#have-a-query)
