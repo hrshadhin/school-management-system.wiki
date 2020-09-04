@@ -1,14 +1,12 @@
 Welcome to the school-management-system wiki!
 
 ## Have a query
-[:arrow_up: Back to top](#index)
 
 :mega: Join our discord channel: [CloudSchool](https://discord.gg/7rXyuu8):mega:
 
 :mega: Send us an email: [info@cloudschoolbd.com](mailto:info@cloudschoolbd.com):mega:
 
 ## Demo
-[:arrow_up: Back to top](#index)
 
 #### Community Edition
 - Website: [http://ce.cloudschoolbd.com](http://ce.cloudschoolbd.com)
@@ -30,7 +28,6 @@ Welcome to the school-management-system wiki!
     admin       | demo123
 
 ## Features
-[:arrow_up: Back to top](#index)
 
 |   Community Edition   |   Enterprise Edition   |
 |-----------------------|:-------------------------:|
@@ -84,7 +81,7 @@ Welcome to the school-management-system wiki!
 
 
 ## Installation
-[:arrow_up: Back to top](#index)
+[:arrow_up: Back to top](#have-a-query)
 
 #### Installing dependencies
 
@@ -160,7 +157,7 @@ Welcome to the school-management-system wiki!
     ```
 
 #### Use the app
-[:arrow_up: Back to top](#index)
+[:arrow_up: Back to top](#have-a-query)
 
 - Website: [http://localhost:8000](http://localhost:8000)
 - App login: [http://localhost:8000/login](http://localhost:8000/login)
@@ -177,16 +174,16 @@ Welcome to the school-management-system wiki!
 - [Enterprise Edition (EE)](http://uge.cloudschoolbd.com)
 
 ## Timeline
-- [Check Here](CHANGELOG.md)
+- [Check Here](https://github.com/hrshadhin/school-management-system/blob/master/CHANGELOG.md)
 
 ## Screenshot
-[:arrow_up: Back to top](#index)
+[:arrow_up: Back to top](#have-a-query)
 
-- ![Dashboard](../assets/screenshots/ce/dashboard.png?raw=true)
-- **[More...](../assets/screenshots/ce/showme.md)**
+- ![Dashboard](https://github.com/hrshadhin/school-management-system/blob/assets/screenshots/ce/dashboard.png?raw=true)
+- **[More...](https://github.com/hrshadhin/school-management-system/blob/assets/screenshots/ce/showme.md)**
 
 ## Contributing
-[:arrow_up: Back to top](#index)
+[:arrow_up: Back to top](#have-a-query)
 
 Don't be shy to make some PR's here :smile:
 
@@ -207,14 +204,14 @@ A big shout out to all the contributers, more specifically to these guys
 - [Oshane Bailey](https://github.com/b4oshany)
 
 ## Issues
-[:arrow_up: Back to top](#index)
+[:arrow_up: Back to top](#have-a-query)
 
 - If you faced any problems, first check previous issue list. If doesn't exists then create a new one.
 - You can report the bugs at the [issue tracker](https://github.com/hrshadhin/school-management-system/issues)
 - If you discover a security vulnerability within CloudSchool app, please send an e-mail to [sos@cloudschoolbd.com](mailto:sos@cloudschoolbd.com). All security vulnerabilities will be promptly addressed.
 
 ## License
-[:arrow_up: Back to top](#index)
+[:arrow_up: Back to top](#have-a-query)
 
 Copyright (c) the respective developers and maintainers, as shown by the AUTHORS file.
 
