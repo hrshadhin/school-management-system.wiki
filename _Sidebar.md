@@ -10,8 +10,4 @@
 - [Documentation](#documentation)
 - [Changelog/Timeline](#timeline)
 - [Screenshot](#screenshot)
-- [Contributing](#contributing)
-  - [To-do](#to-do)
-  - [Contributers](#contributers)
 - [Issues](#issues)
-- [License](#license)
