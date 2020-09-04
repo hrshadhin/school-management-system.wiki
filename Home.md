@@ -1,4 +1,4 @@
-Welcome to the school-management-system wiki!
+Welcome to the CloudSchool wiki!
 
 ## Have a query
 
@@ -168,7 +168,7 @@ Welcome to the school-management-system wiki!
     admin       | demo123
 
 ## Documentation
-[:arrow_up: Back to top](#index)
+[:arrow_up: Back to top](#have-a-query)
 
 - [Community Edition (CE)](http://ugc.cloudschoolbd.com)
 - [Enterprise Edition (EE)](http://uge.cloudschoolbd.com)
@@ -182,54 +182,9 @@ Welcome to the school-management-system wiki!
 - ![Dashboard](https://github.com/hrshadhin/school-management-system/blob/assets/screenshots/ce/dashboard.png?raw=true)
 - **[More...](https://github.com/hrshadhin/school-management-system/blob/assets/screenshots/ce/showme.md)**
 
-## Contributing
-[:arrow_up: Back to top](#have-a-query)
-
-Don't be shy to make some PR's here :smile:
-
-#### To-do
-- [ ] Add **unit & integration**. Like real quick!
-- [ ] Add shortcut link for create things. i.e: `student`, `attendance`, `marks` etc
-- [ ] Add new UI theme version **AdminLTE**
-- [ ] Update Jquery with datetime picker library
-
-#### Contributers
-
-A big shout out to all the contributers, more specifically to these guys
-
-- [H.R. Shadhin](https://github.com/hrshadhin)
-- [Ashutosh Das](https://github.com/pyprism)
-- [order4adwriter](https://github.com/order4adwriter)
-- [Zahid Irfan](https://github.com/zahidirfan)
-- [Oshane Bailey](https://github.com/b4oshany)
-
 ## Issues
 [:arrow_up: Back to top](#have-a-query)
 
 - If you faced any problems, first check previous issue list. If doesn't exists then create a new one.
 - You can report the bugs at the [issue tracker](https://github.com/hrshadhin/school-management-system/issues)
 - If you discover a security vulnerability within CloudSchool app, please send an e-mail to [sos@cloudschoolbd.com](mailto:sos@cloudschoolbd.com). All security vulnerabilities will be promptly addressed.
-
-## License
-[:arrow_up: Back to top](#have-a-query)
-
-Copyright (c) the respective developers and maintainers, as shown by the AUTHORS file.
-
-This program is free software: you can redistribute it and/or modify
-it under the terms of the GNU Affero General Public License as published
-by the Free Software Foundation, either version 3 of the License, or any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU Affero General Public License for more details.
-
-You should have received a copy of the GNU Affero General Public License
-along with this program.  If not, see <http://www.gnu.org/licenses/>.
-
-All Frameworks and libraries are distributed with it's own license.
-
-**As it is a free(free as in freedom) software. To keep the credit for this works, you should
-not remove application footer information text**
-
-**Why AGPL? [Read Here](https://www.gnu.org/licenses/why-affero-gpl.html)**
